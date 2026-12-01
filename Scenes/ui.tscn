@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://gukx2or5b0ul"]
+
+[ext_resource type="Script" uid="uid://bdkaqyl8wpx38" path="res://Scripts/ui.gd" id="1_jxero"]
+
+[node name="UI" type="Node2D" unique_id=1039930073]
+script = ExtResource("1_jxero")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1428994704]

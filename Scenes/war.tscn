@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://ca7ln6pml765k"]
+
+[ext_resource type="PackedScene" uid="uid://gukx2or5b0ul" path="res://Scenes/ui.tscn" id="1_rteo7"]
+[ext_resource type="PackedScene" uid="uid://7puh5lev1ytf" path="res://Scenes/game.tscn" id="1_xbu2l"]
+
+[node name="War" type="Node2D" unique_id=1234033117]
+
+[node name="UI" parent="." unique_id=1039930073 instance=ExtResource("1_rteo7")]
+
+[node name="Camera2D" type="Camera2D" parent="UI" unique_id=1796896874]
+zoom = Vector2(2.5, 2.5)
+
+[node name="Game" parent="." unique_id=1680771416 node_paths=PackedStringArray("ui") instance=ExtResource("1_xbu2l")]
+ui = NodePath("../UI")
