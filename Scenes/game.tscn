@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://7puh5lev1ytf"]
-
-[ext_resource type="Script" uid="uid://dere8ohhd2bhe" path="res://Scripts/game.gd" id="1_ebmjs"]
-
-[node name="Game" type="Node2D" unique_id=1680771416]
-script = ExtResource("1_ebmjs")

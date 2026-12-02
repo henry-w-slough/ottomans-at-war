@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://dse0kup1ljwvb"
+path="res://.godot/imported/collecting_taxes.dialogue-2d39b6ba936a7407ada2a340198408ca.tres"
+
+[deps]
+
+source_file="res://Dialogue/collecting_taxes.dialogue"
+dest_files=["res://.godot/imported/collecting_taxes.dialogue-2d39b6ba936a7407ada2a340198408ca.tres"]
+
+[params]
+
+defaults=true

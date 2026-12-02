@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dygugto57ak85"]
+
+[ext_resource type="Script" uid="uid://dorcwk2jxhw7s" path="res://Scripts/cutscene_background.gd" id="1_mlxs6"]
+[ext_resource type="Texture2D" uid="uid://ctxdlclhha5fm" path="res://Assets/bursa_grand_mosque.png" id="2_15b3e"]
+[ext_resource type="Texture2D" uid="uid://bi8bbqsea2hny" path="res://Assets/rumeli_fortress.png" id="3_3om7t"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gblqm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_15b3e")
+}],
+"loop": 1,
+"name": &"bursa_grand_mosque",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_3om7t")
+}],
+"loop": 1,
+"name": &"rumeli_fortress",
+"speed": 3.0
+}]
+
+[node name="SultanTalk" type="Node2D" unique_id=573663665]
+script = ExtResource("1_mlxs6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1059718870]
+sprite_frames = SubResource("SpriteFrames_gblqm")
+animation = &"bursa_grand_mosque"
