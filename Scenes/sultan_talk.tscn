@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://dygugto57ak85"]
 
-[ext_resource type="Script" uid="uid://dorcwk2jxhw7s" path="res://Scripts/cutscene_background.gd" id="1_mlxs6"]
+[ext_resource type="Script" uid="uid://b7xj1s6tafsjb" path="res://Scripts/sultan_talk.gd" id="1_15b3e"]
 [ext_resource type="Texture2D" uid="uid://ctxdlclhha5fm" path="res://Assets/bursa_grand_mosque.png" id="2_15b3e"]
 [ext_resource type="Texture2D" uid="uid://bi8bbqsea2hny" path="res://Assets/rumeli_fortress.png" id="3_3om7t"]
+[ext_resource type="Resource" uid="uid://dg54imtxpwf6e" path="res://Dialogue/sultan_talk.dialogue" id="4_dialogue"]
+[ext_resource type="Texture2D" uid="uid://b17xf8fjxi2tv" path="res://Assets/osman_1.png" id="5_3om7t"]
+[ext_resource type="Texture2D" uid="uid://fn5eneyjpo5t" path="res://Assets/mehmed_2.png" id="5_df6v7"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_gblqm"]
 animations = [{
@@ -23,9 +26,39 @@ animations = [{
 "speed": 3.0
 }]
 
-[node name="SultanTalk" type="Node2D" unique_id=573663665]
-script = ExtResource("1_mlxs6")
+[sub_resource type="SpriteFrames" id="SpriteFrames_x1ucj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_df6v7")
+}],
+"loop": 1,
+"name": &"mehmed_2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_3om7t")
+}],
+"loop": 1,
+"name": &"osman_1",
+"speed": 5.0
+}]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1059718870]
+[node name="SultanTalk" type="Node2D" unique_id=573663665]
+script = ExtResource("1_15b3e")
+dialogue = ExtResource("4_dialogue")
+
+[node name="BackgroundSprite" type="AnimatedSprite2D" parent="." unique_id=1059718870]
 sprite_frames = SubResource("SpriteFrames_gblqm")
 animation = &"bursa_grand_mosque"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1692372807]
+position = Vector2(-4, 74)
+zoom = Vector2(1.2, 1.2)
+
+[node name="SultanSprite" type="AnimatedSprite2D" parent="." unique_id=336435362]
+position = Vector2(16, 83)
+scale = Vector2(3.165, 3.135)
+sprite_frames = SubResource("SpriteFrames_x1ucj")
+animation = &"osman_1"

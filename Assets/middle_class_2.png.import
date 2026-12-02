@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chhrmclpya1ca"
-path="res://.godot/imported/cannon.png-9d2b3e012890521845b77f0f6cf9b14e.ctex"
+uid="uid://denor641seias"
+path="res://.godot/imported/middle_class_2.png-a19acdb08b68eac4e65518c41ce6f29e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/cannon.png"
-dest_files=["res://.godot/imported/cannon.png-9d2b3e012890521845b77f0f6cf9b14e.ctex"]
+source_file="res://Assets/middle_class_2.png"
+dest_files=["res://.godot/imported/middle_class_2.png-a19acdb08b68eac4e65518c41ce6f29e.ctex"]
 
 [params]
 
