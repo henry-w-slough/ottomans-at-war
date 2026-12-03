@@ -1,3 +1,39 @@
 [gd_scene format=3 uid="uid://bpo4ov0pl5b8n"]
 
+[ext_resource type="Script" uid="uid://d3lhsdwr5ia2r" path="res://Scripts/collecting_resources.gd" id="1_tbpmq"]
+[ext_resource type="Texture2D" uid="uid://th2v7fafv112" path="res://Assets/collecting_resources.png" id="2_64bie"]
+[ext_resource type="Texture2D" uid="uid://bebvwyoml3401" path="res://Assets/middle_class_1.png" id="2_xvf4t"]
+[ext_resource type="Texture2D" uid="uid://denor641seias" path="res://Assets/middle_class_2.png" id="3_64bie"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_in6rm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_xvf4t")
+}],
+"loop": 1,
+"name": &"middle_class_1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_64bie")
+}],
+"loop": 1,
+"name": &"middle_class_2",
+"speed": 5.0
+}]
+
 [node name="CollectingResources" type="Node2D" unique_id=1689401698]
+script = ExtResource("1_tbpmq")
+
+[node name="CollectingResources" type="Sprite2D" parent="." unique_id=123471854]
+position = Vector2(583, 346.00003)
+scale = Vector2(6.25, 5.08)
+texture = ExtResource("2_64bie")
+
+[node name="Peasant" type="AnimatedSprite2D" parent="." unique_id=505739836]
+position = Vector2(583, 466)
+scale = Vector2(3.7924995, 3.705)
+sprite_frames = SubResource("SpriteFrames_in6rm")
+animation = &"middle_class_2"

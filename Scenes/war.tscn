@@ -1,3 +1,78 @@
 [gd_scene format=3 uid="uid://btcy4e6pobw03"]
 
+[ext_resource type="Script" uid="uid://sp6e7cfm5ai8" path="res://Scripts/war.gd" id="1_hbs0j"]
+[ext_resource type="Texture2D" uid="uid://c4wa42oewjclp" path="res://Assets/byzantine.jpg" id="2_ni8ts"]
+[ext_resource type="Texture2D" uid="uid://cmtf8vr7yq2nj" path="res://Assets/constantinople.jpg" id="3_jok7b"]
+[ext_resource type="Texture2D" uid="uid://bmtyd7hul3x0w" path="res://Assets/cannon.png" id="4_ni8ts"]
+[ext_resource type="PackedScene" uid="uid://buo85piq34d8k" path="res://Scenes/button.tscn" id="5_jok7b"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_in6rm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ni8ts")
+}],
+"loop": 1,
+"name": &"byzantine",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_jok7b")
+}],
+"loop": 1,
+"name": &"constantinople",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bctok"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_ni8ts")
+}],
+"loop": 1,
+"name": &"cannon",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="War" type="Node2D" unique_id=959553031]
+script = ExtResource("1_hbs0j")
+
+[node name="BackgroundSprite" type="AnimatedSprite2D" parent="." unique_id=1199737680]
+position = Vector2(647, 384)
+scale = Vector2(1.7650684, 1.7988095)
+sprite_frames = SubResource("SpriteFrames_in6rm")
+animation = &"constantinople"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2138780489]
+position = Vector2(662, 377)
+zoom = Vector2(0.5, 0.5)
+editor_draw_limits = true
+editor_draw_drag_margin = true
+
+[node name="ActionSprite" type="AnimatedSprite2D" parent="Camera2D" unique_id=2082863459]
+position = Vector2(-33, 163)
+scale = Vector2(3.9566667, 3.59)
+sprite_frames = SubResource("SpriteFrames_bctok")
+animation = &"cannon"
+
+[node name="EndBattleButton" parent="." unique_id=1699637506 instance=ExtResource("5_jok7b")]
+position = Vector2(-303, -57)
+signal_name = &"end_war"
+label_text = "End Battle"
+
+[node name="SendGunmanButton" parent="." unique_id=1834689457 instance=ExtResource("5_jok7b")]
+position = Vector2(-305, 299)
+signal_name = &"send_gunman"
+label_text = "Send Gunman"
+
+[node name="ShootCannonButton" parent="." unique_id=1074793461 instance=ExtResource("5_jok7b")]
+position = Vector2(-298, 666)
+signal_name = &"shoot_cannon"
+label_text = "Shoot Cannon"

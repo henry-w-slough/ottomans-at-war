@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://buo85piq34d8k"]
+
+[ext_resource type="Script" uid="uid://bvglxvliuip42" path="res://Scripts/button.gd" id="1_button"]
+[ext_resource type="Texture2D" uid="uid://cockdxasj8umb" path="res://Assets/button.png" id="2_0kpiu"]
+[ext_resource type="FontFile" uid="uid://b3vhfisumat5c" path="res://Assets/font.ttf" id="3_smycg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hitbox"]
+size = Vector2(298, 295)
+
+[sub_resource type="Theme" id="Theme_in6rm"]
+default_font = ExtResource("3_smycg")
+default_font_size = 26
+
+[node name="Button" type="CharacterBody2D" unique_id=1231594909]
+input_pickable = true
+script = ExtResource("1_button")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=973725105]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_hitbox")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=238491952]
+texture = ExtResource("2_0kpiu")
+
+[node name="Label" type="Label" parent="." unique_id=1278696943]
+offset_left = -127.0
+offset_top = -127.0
+offset_right = 131.0
+offset_bottom = 130.0
+theme = SubResource("Theme_in6rm")
+text = "Send Troops
+"
+horizontal_alignment = 1
+vertical_alignment = 1
