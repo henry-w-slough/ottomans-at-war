@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cu5uhksruu8qv"]
+
+[ext_resource type="Texture2D" uid="uid://bmtyd7hul3x0w" path="res://Assets/cannon.png" id="1_b6w8q"]
+
+[node name="Pregame" type="Node2D" unique_id=879477015]
+
+[node name="Cannon" type="Sprite2D" parent="." unique_id=1289630827]
+position = Vector2(341.00006, -14.5)
+scale = Vector2(6.58, 4.65)
+texture = ExtResource("1_b6w8q")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=174816895]
+position = Vector2(171, 582)
+zoom = Vector2(100, 100)

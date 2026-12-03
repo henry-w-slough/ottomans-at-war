@@ -2,14 +2,14 @@
 
 [ext_resource type="Script" uid="uid://bvglxvliuip42" path="res://Scripts/button.gd" id="1_button"]
 [ext_resource type="Texture2D" uid="uid://cockdxasj8umb" path="res://Assets/button.png" id="2_0kpiu"]
-[ext_resource type="FontFile" uid="uid://b3vhfisumat5c" path="res://Assets/font.ttf" id="3_smycg"]
+[ext_resource type="FontFile" uid="uid://cuaja83av11xr" path="res://Assets/font.ttf" id="3_smycg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hitbox"]
 size = Vector2(298, 295)
 
 [sub_resource type="Theme" id="Theme_in6rm"]
 default_font = ExtResource("3_smycg")
-default_font_size = 26
+default_font_size = 40
 
 [node name="Button" type="CharacterBody2D" unique_id=1231594909]
 input_pickable = true

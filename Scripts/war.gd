@@ -1,12 +1,23 @@
 extends Node2D
 
+const ACTION_ANIMATION_DURATION := 1.0
+
 @onready var _background_sprite: AnimatedSprite2D = $BackgroundSprite
 @onready var _action_sprite: AnimatedSprite2D = $Camera2D/ActionSprite
 
+var _action_reset_timer: Timer
+
 func _ready() -> void:
-	if Globals.BATTLE_NUM == 1:
+
+	_action_reset_timer = Timer.new()
+	_action_reset_timer.one_shot = true
+	_action_reset_timer.timeout.connect(_reset_action_animation)
+	add_child(_action_reset_timer)
+	_action_sprite.visible = false
+
+	if Globals.BATTLE_NUM == 0:
 		_background_sprite.play("constantinople")
-	else:
+	if Globals.BATTLE_NUM == 1:
 		_background_sprite.play("byzantine")
 
 	_connect_button_signal("EndBattleButton", _on_end_war)
@@ -28,8 +39,18 @@ func _on_end_war() -> void:
 
 
 func _on_gunman() -> void:
-	_action_sprite.play("gunman")
+	_play_action_animation("gunman")
 
 
 func _on_cannon() -> void:
-	_action_sprite.play("cannon")
+	_play_action_animation("cannon")
+
+
+func _play_action_animation(animation: StringName) -> void:
+	_action_sprite.visible = true
+	_action_sprite.play(animation)
+	_action_reset_timer.start(ACTION_ANIMATION_DURATION)
+
+
+func _reset_action_animation() -> void:
+	_action_sprite.visible = false

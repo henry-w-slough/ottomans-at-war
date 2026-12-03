@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://nwniqagm3j0r"]
 
 [ext_resource type="Script" uid="uid://nq6k02ufstes" path="res://Scripts/balloon.gd" id="1_36de5"]
-[ext_resource type="FontFile" uid="uid://b3vhfisumat5c" path="res://Assets/font.ttf" id="2_5iodc"]
+[ext_resource type="FontFile" uid="uid://cuaja83av11xr" path="res://Assets/font.ttf" id="2_5iodc"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/nodes/dialogue_label/dialogue_label.tscn" id="2_a8ve6"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd" id="3_72ixx"]
 
@@ -81,7 +81,7 @@ PanelContainer/styles/panel = SubResource("StyleBoxFlat_qkmqt")
 [sub_resource type="Theme" id="Theme_nrerx"]
 default_font = ExtResource("2_5iodc")
 
-[sub_resource type="Theme" id="Theme_5iodc"]
+[sub_resource type="Theme" id="Theme_kas4t"]
 default_font = ExtResource("2_5iodc")
 
 [sub_resource type="Animation" id="Animation_nlsx6"]
@@ -178,7 +178,7 @@ scroll_active = false
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
-theme = SubResource("Theme_5iodc")
+theme = SubResource("Theme_kas4t")
 text = "Dialogue..."
 
 [node name="Control" type="Control" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/HBoxContainer" unique_id=418507161]
