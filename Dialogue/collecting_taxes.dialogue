@@ -1,3 +1,29 @@
 ~ start
-Low class person: Hello take my money I am a farmer lol.
-=> END
+
+ Farmer: Praise Yaweh, how are you doing?
+
+- Tell me about yourself.
+	 Farmer: I am a farmer for the Ottoman Empire. I farm wheat and my taxes are collected by a calvaryman, of whom I don't know the name. It is no interest to me as long as I have a roof over my head and food on my table for me and my family.
+	 Farmer: Occasionally, I am sent to do labor for the state like construction, or my food stores are dug farther into for war. Is that what your here for? Or is it taxes this time?
+	=> start
+	
+- What is it like being a non-Muslim in the empire?
+	 Farmer: Being a Non-Muslim in this empire is well, but it is not without downsides.
+	 Farmer: I can practice my religion freely and others are tolerant of me. I get state protection for my life and my property as well.
+	 Farmer: Though, I also am required to pay a tax and am seen as legally lower than Sunni Muslims.
+	 Farmer: To me, this is worth the cost. In Europe, I was outcasted and almost imprisoned because of my religion. 
+	 Farmer: For women it is largely the same. Upsides with downsides as well.
+	 Farmer: Women also have legal rights but are limited to some degree. They usually get half inheritance of a relative, couldn't hold goverment roles, and their testiomy wasn't as impactful in a court.
+	 Farmer: For many women, they also believe the upsides are worth the downsides just as I do.
+	=> start
+
+- What happened to your son?
+	Farmer: My son was taken by the state years ago. He trains now under the Sultan. 
+	Farmer: Just between us, him and I keep a secret line of contact under the nose of the state. I couldn't live my life without him and I miss him dearly.
+	Farmer: The system is called the devshirme system. They take young boys and cut the connection with their family so they protect and listen completely to the Sultan.
+	Farmer: For some the cause is good. It leaves them one less mouth to feed. For me, I just miss my son.
+	=> start
+	
+- Goodbye
+	 Farmer: I'll get back to farming now. Continue on.
+	=> END

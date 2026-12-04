@@ -22,7 +22,7 @@ animations = [{
 "texture": ExtResource("3_3om7t")
 }],
 "loop": 1,
-"name": &"rumeli_fortress",
+"name": &"topkapi_palace",
 "speed": 3.0
 }]
 
@@ -51,7 +51,7 @@ dialogue = ExtResource("4_dialogue")
 
 [node name="BackgroundSprite" type="AnimatedSprite2D" parent="." unique_id=1059718870]
 sprite_frames = SubResource("SpriteFrames_gblqm")
-animation = &"bursa_grand_mosque"
+animation = &"topkapi_palace"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1692372807]
 position = Vector2(-4, 74)

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://b103elqqgdx61"
+path="res://.godot/imported/collecting_resources_2.dialogue-1ea5ac0e1725bbe727abd182486a8b27.tres"
+
+[deps]
+
+source_file="res://Dialogue/collecting_resources_2.dialogue"
+dest_files=["res://.godot/imported/collecting_resources_2.dialogue-1ea5ac0e1725bbe727abd182486a8b27.tres"]
+
+[params]
+
+defaults=true

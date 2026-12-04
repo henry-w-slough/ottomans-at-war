@@ -1,3 +1,41 @@
 [gd_scene format=3 uid="uid://duphrupbyl6d8"]
 
+[ext_resource type="Texture2D" uid="uid://3n3nngc82gkm" path="res://Assets/farmland.png" id="1_bwra5"]
+[ext_resource type="Texture2D" uid="uid://cxh5adugfxe7y" path="res://Assets/low_class.png" id="1_o8edh"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_in6rm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_bwra5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_evw5p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_o8edh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="CollectingTaxes" type="Node2D" unique_id=1793781192]
+
+[node name="BackgroundSprite" type="AnimatedSprite2D" parent="." unique_id=1352390333]
+position = Vector2(934, 548)
+scale = Vector2(4.9775, 4.46)
+sprite_frames = SubResource("SpriteFrames_in6rm")
+
+[node name="CharacterSprite" type="AnimatedSprite2D" parent="." unique_id=80663328]
+position = Vector2(962.9999, 1003.00006)
+scale = Vector2(5.81, 6.1600003)
+sprite_frames = SubResource("SpriteFrames_evw5p")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=131283453]
+position = Vector2(798, 679)

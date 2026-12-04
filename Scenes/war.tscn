@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://sp6e7cfm5ai8" path="res://Scripts/war.gd" id="1_hbs0j"]
 [ext_resource type="Texture2D" uid="uid://c4wa42oewjclp" path="res://Assets/byzantine.jpg" id="2_ni8ts"]
 [ext_resource type="Texture2D" uid="uid://bmtyd7hul3x0w" path="res://Assets/cannon.png" id="4_ni8ts"]
+[ext_resource type="Texture2D" uid="uid://bprewmqrmqxx2" path="res://Assets/gunman.png" id="5_cf0i1"]
 [ext_resource type="PackedScene" uid="uid://buo85piq34d8k" path="res://Scenes/button.tscn" id="5_jok7b"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_in6rm"]
@@ -36,7 +37,10 @@ animations = [{
 "name": &"default",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_cf0i1")
+}],
 "loop": 1,
 "name": &"gunman",
 "speed": 5.0
@@ -73,7 +77,7 @@ editor_draw_limits = true
 editor_draw_drag_margin = true
 
 [node name="ActionSprite" type="AnimatedSprite2D" parent="Camera2D" unique_id=2082863459]
-position = Vector2(-62, 13.999985)
-scale = Vector2(3.9566667, 4.2383337)
+position = Vector2(71.66673, 208.08333)
+scale = Vector2(6.473334, 7.0191674)
 sprite_frames = SubResource("SpriteFrames_bctok")
-animation = &"cannon"
+animation = &"gunman"

@@ -1,0 +1,16 @@
+~ start
+
+Artisan Guild Member: Nice to see you again, I heard good word of the war!
+
+- What are the flaws of the Ottoman Empire?
+    Artisan Guild Member: Let's keep this between you and me, yeah?
+    Artisan Guild Member: The Ottoman Empire, even in it's greatness, will fall too, and I can see it's flaws already.
+    Artisan Guild Member: For one, the arms forces are becoming outdated. What was the new technology of today is now evolving quicker than we adapt. Others are quickly becoming more powerful and we can't keep up.
+    Artisan Guild Member: And other countries are becoming less reliant on our trade routes. Now our power is becoming weaker since there is less reliance on us.
+    Artisan Guild Member: With this, I've seen firsthand corruption in the administration! Bribery seems to be becoming more and more frequent in the local districts. The inefficiency is rampant!
+    Artisan Guild Member: Shhh... do you hear that? I can't talk about this any longer. If you need anything else from me, feel free to stop by.
+    => start
+    
+- Goodbye
+    Artisan Guild Member: Have a good day.
+    => END

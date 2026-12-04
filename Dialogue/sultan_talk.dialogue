@@ -1,3 +1,40 @@
 ~ start
-Sultan: Hello I am the sultan this is a cool test.
-=> END
+Osman I: Hello to you, what have you come to discuss with your Sultan?
+
+- Tell me about yourself.
+	Osman I: I am Osman I, the great Sultan and founder of the Ottoman Empire.
+	Osman I: I founded this empire in 1302, after the Battle of Bapheus, which marked the turning point of independence for us. By capturing small towns and fortresses around the Byzantine Empire, I allowed my growing number of people to start settling and developing the empire you stand in today.
+	Osman I: I also led the military forces that grew our territory. I strategized and executed our plans to capture Byzantine lands, leading the army to victory.
+	Osman I: My actions began the great Ottoman Empire which will last for centuries past my time.
+	Osman I: Maybe soon we will finally capture Constantinople of the Byzantine Empire and end them once and for all.
+	=> start
+	
+- What is life like as a member of the high class?
+	Osman I: Me and the others in the high class live well. Scholars, military leaders, and judges of all kind live this life.
+	Osman I: We are fully exempt of taxes and we live in grand mansions and palaces.
+	Osman I: We also have high political influence in the empire. Though, rivalries or competition for our positions is common as they are highly sought over. Job security is not guaranteed.
+	Osman I: Many of us are literate and highly educated, and we are some of the only people in the empire to have that opportunity.
+	=> start
+	
+- Where are we right now?
+	Osman I: We stand in the Bursa Grand Mosque, a great feat in my empire's architectural history. It has 20 domes on it's roof and a sprawling water basin that is shined on by beautiful sunlight all around the room.
+	Osman I: On the walls there are many messages in our language. Ottoman Turkish. Many of these messages come from the Quaran.
+	Osman I: To me, this mosque shows the greatness our empire has to offer. We've come so far and this feels to be the monument of our achievements.
+	=> start
+	
+- I want to lead an army to Constantinople.
+	Osman I: So you want to lead your army to end the great Byzantine Empire? Though brave, you must know the danger of your mission. We have failed many times trying to take it.
+	Osman I: The Byzantine walls are towering, you may need some sort of high power weaponry with power beyond swords and bows. Not only this, but the city is surrounded by water on 3 sides, you must squeeze it from every angle if you wish to take it.
+	Osman I: You have your Sultan's blessing. May Allah bless you and your army on your journey... that is if your Sunni Muslim.
+	Osman I: If I do not make it to see the victory in person, then let it be that I see it from above after my Day of Judgement.
+	=> start
+
+- How do you run the Ottoman Empire?
+	Osman I: My empire is run with me as the leader, the Sultan, and power distributed among different provinces.
+	Osman I: The provinces each are run by a governor appointed by me. They acted as a representative for their area, maintained the law, and managed taxes.
+	Osman I: Judges were also appointed by the state. They presided over local courts and administered their district.
+	=> start
+	
+- Goodbye
+	Osman I: Go now to the Artisan Guild and collect your resources to prepare.
+	=> END
