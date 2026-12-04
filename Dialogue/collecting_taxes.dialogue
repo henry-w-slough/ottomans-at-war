@@ -1,29 +1,29 @@
 ~ start
 
- Farmer: Praise Yaweh, how are you doing?
+Farmer: Praise Yahweh, how are you doing?
 
 - Tell me about yourself.
-	 Farmer: I am a farmer for the Ottoman Empire. I farm wheat and my taxes are collected by a calvaryman, of whom I don't know the name. It is no interest to me as long as I have a roof over my head and food on my table for me and my family.
-	 Farmer: Occasionally, I am sent to do labor for the state like construction, or my food stores are dug farther into for war. Is that what your here for? Or is it taxes this time?
+	Farmer: I am a farmer in the Ottoman Empire. I grow wheat, and my taxes are collected by a cavalryman whose name I don't know. It doesn't matter to me, as long as I have a roof over my head and food on the table for my family and me.
+	Farmer: Occasionally, I am required to work for the state, such as on construction projects, or my food stores are depleted to support the war. Is that what you're here for, or are you here to collect taxes this time?
 	=> start
 	
 - What is it like being a non-Muslim in the empire?
-	 Farmer: Being a Non-Muslim in this empire is well, but it is not without downsides.
-	 Farmer: I can practice my religion freely and others are tolerant of me. I get state protection for my life and my property as well.
-	 Farmer: Though, I also am required to pay a tax and am seen as legally lower than Sunni Muslims.
-	 Farmer: To me, this is worth the cost. In Europe, I was outcasted and almost imprisoned because of my religion. 
-	 Farmer: For women it is largely the same. Upsides with downsides as well.
-	 Farmer: Women also have legal rights but are limited to some degree. They usually get half inheritance of a relative, couldn't hold goverment roles, and their testiomy wasn't as impactful in a court.
-	 Farmer: For many women, they also believe the upsides are worth the downsides just as I do.
+	Farmer: Being a non-Muslim in this empire is all right, but it has its downsides.
+	Farmer: I can practice my religion freely, and others are tolerant of me. The state also protects my life and property.
+	Farmer: However, I am required to pay a tax and am considered legally inferior to Sunni Muslims.
+	Farmer: To me, this is worth the cost. In Europe, I was ostracized and nearly imprisoned because of my religion.
+	Farmer: For women, it is largely the same: there are upsides and downsides.
+	Farmer: Women also have legal rights, but they are limited in some ways. They usually inherit half of a relative's estate, cannot hold government roles, and have testimony that carries less weight in court.
+	Farmer: Many women believe the upsides are worth the downsides, just as I do.
 	=> start
 
 - What happened to your son?
-	Farmer: My son was taken by the state years ago. He trains now under the Sultan. 
-	Farmer: Just between us, him and I keep a secret line of contact under the nose of the state. I couldn't live my life without him and I miss him dearly.
-	Farmer: The system is called the devshirme system. They take young boys and cut the connection with their family so they protect and listen completely to the Sultan.
-	Farmer: For some the cause is good. It leaves them one less mouth to feed. For me, I just miss my son.
+	Farmer: My son was taken by the state years ago. He is now training under the Sultan.
+	Farmer: Just between us, he and I keep in secret contact behind the state's back. I couldn't live without him, and I miss him dearly.
+	Farmer: The system is called devshirme. The state takes young boys and severs their ties with their families so they will serve and obey the Sultan completely.
+	Farmer: Some see a benefit in the system: it leaves families with one less mouth to feed. But I just miss my son.
 	=> start
 	
 - Goodbye
-	 Farmer: I'll get back to farming now. Continue on.
+	Farmer: I'll get back to farming now. You should be on your way.
 	=> END

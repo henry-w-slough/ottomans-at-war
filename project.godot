@@ -40,7 +40,7 @@ enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
 
 [internationalization]
 
-locale/translations_pot_files=PackedStringArray("res://Dialogue/collecting_resources.dialogue", "res://Dialogue/collecting_taxes.dialogue", "res://Dialogue/sultan_talk.dialogue", "res://Dialogue/sultan_talk_2.dialogue", "res://Dialogue/collecting_resources_2.dialogue", "res://Dialogue/collecting_taxes_2.dialogue")
+locale/translations_pot_files=PackedStringArray("res://Dialogue/collecting_resources.dialogue", "res://Dialogue/collecting_taxes.dialogue", "res://Dialogue/sultan_talk.dialogue", "res://Dialogue/sultan_talk_2.dialogue", "res://Dialogue/collecting_resources_2.dialogue")
 
 [physics]
 

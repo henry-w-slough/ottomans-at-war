@@ -9,28 +9,28 @@ Artisan Guild Member: Hello, what can I do for you?
 	=> start
 
 - What is the hierarchy like in the Artisan Guild?
-	Artisan Guild Member: We are split into Apprentices, Journeymen, and Masters. That applies to any craft.
+	Artisan Guild Member: We are divided into apprentices, journeymen, and masters. This structure applies to every craft.
 	Artisan Guild Member: Apprentices train under a master. They learn the fundamentals of what it means to properly do the job. This can include chores, disciplines, or actual hands-on work.
-	Artisan Guild Member: Journeymen are Apprentices that have trained long enough to get close to independency. They are proficient, but not necessarily a master yet.
-	Artisan Guild Member: Masters are very well trained craftsmen that are proficient enough to not only be fully independent, but also train others and be interconnected in the governance of the guild.
+	Artisan Guild Member: Journeymen are apprentices who have trained long enough to become nearly independent. They are proficient, but are not necessarily masters yet.
+	Artisan Guild Member: Masters are highly trained craftspeople. They are skilled enough to work independently, train others, and take part in the guild's governance.
 	=> start
 
 - Where do you get your resources from?
-	Artisan Guild Member: Our resources come from different imports and from resources that we have here in the Ottoman Empire.
-	Artisan Guild Member: We import resources like clothes from Europe, spices, and glassware from other countries. Some of our exports are silks, fabrics, cotton, and different agricultural products as well.
-	Artisan Guild Member: We, as in the Ottoman Empire, have control over the Black and Red Seas as well, which allow us to tax other ships coming in. With this, we also use the Silk Road and the Mediterranean Sea to import and export our goods.
+	Artisan Guild Member: Our resources come from imports and from within the Ottoman Empire.
+	Artisan Guild Member: We import goods such as clothing from Europe, spices, and glassware from other countries. We also export silk, fabrics, cotton, and various agricultural products.
+	Artisan Guild Member: The Ottoman Empire also controls the Black and Red Seas, allowing us to tax incoming ships. We use the Silk Road and the Mediterranean Sea to import and export goods as well.
 	=> start
 
 - Do you pay taxes?
-	Artisan Guild Member: Yes, me and the other Artisan Guild Members all pay taxes.
-	Artisan Guild Member: Taxes in the Ottoman Empire are paid largely through the Timar System, where one is appointed a plot of land that is farmed and can take a portion of the revenue in exchange for military service or local administration.
-	Artisan Guild Member: Also, any product moving through ports, markets, or any other exchange may face a fee as well.
+	Artisan Guild Member: Yes, the other members of the Artisan Guild and I all pay taxes.
+	Artisan Guild Member: Taxes in the Ottoman Empire are collected largely through the Timar System. Under this system, a person is appointed a plot of land to farm and may keep a portion of its revenue in exchange for military service or local administration.
+	Artisan Guild Member: Products moving through ports, markets, or other exchanges may also be subject to fees.
 	=> start
 
 - We plan to take Constantinople and we need supplies.
-	Artisan Guild Member: Oh great, more resources going to war! 
-	Artisan Guild Member: I will discuss proper measures with my fellow artisan guild members. 
-	Artisan Guild Member: If it is what the Sultan wishes, it is what we will figure out.
+	Artisan Guild Member: Oh, great! More resources for the war!
+	Artisan Guild Member: I will discuss this with my fellow Artisan Guild members.
+	Artisan Guild Member: If that is what the Sultan wishes, we will find a way to make it happen.
 	=> start
 	
 - Goodbye

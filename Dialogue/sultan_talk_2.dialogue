@@ -1,34 +1,34 @@
 ~ start
 
-Mehmed the Conqueror: Hello there, how can I help you?
+Mehmed the Conqueror: Hello there. How can I help you?
 
 - We've won Constantinople!
-    Mehmed the Conqueror: So we have. Now our territory is bigger and stronger than ever.
-    Mehmed the Conqueror: I will rename the city Istanbul. It will be the heart of the Ottoman Empire.
-    Mehmed the Conqueror: With your lead, we've won the war. Our weapons of gunpowder and smoke took down the walls and the troops, and after a long fight, we prevailed.
+    Mehmed the Conqueror: So we have! Our territory is now larger and stronger than ever.
+    Mehmed the Conqueror: I will rename the city Istanbul. It will become the heart of the Ottoman Empire.
+    Mehmed the Conqueror: Under your leadership, we won the war. Our gunpowder weapons brought down the walls and defeated the troops. After a long fight, we prevailed.
 
 - Tell me about yourself.
     Mehmed the Conqueror: I am Mehmed the Conqueror. My rule began in 1444.
-    Mehmed the Conqueror: After this last battle, I've now conquered what was Constantinople! Not only did this gain land for us Ottomans, now we have connections to Europe as well.
+    Mehmed the Conqueror: With this latest victory, I have conquered Constantinople! This not only gained land for the Ottomans but also gave us connections to Europe.
     Mehmed the Conqueror: This is surely a new frontier for the Ottomans.
     => start
 
 - Where are we?
-    Mehmed the Conqueror: Here I have created the Topkapi Palace for the Sultans of the future!
-    Mehmed the Conqueror: Not only does this act as a place where the Sultan can live, it is also an elite academy for the education of our top administrators.
-    Mehmed the Conqueror: This place represents the hierachy of the Sultan rule. It shows the absolute power the Sultan has by seperating him from everyone else completely.
+    Mehmed the Conqueror: I created Topkapi Palace as a home for future sultans!
+    Mehmed the Conqueror: It serves not only as a residence for the Sultan but also as an elite academy for educating our top administrators.
+    Mehmed the Conqueror: This place represents the hierarchy of the Sultan's rule. It shows the Sultan's absolute power by separating him completely from everyone else.
     => start
 
 - How is language used in the Ottoman Empire?
-    Mehmed the Conqueror: Language to us Ottomans is of utmost importance.
-    Mehmed the Conqueror: Our main language is Ottoman Turkish. We use writing for things like architectural inscriptions, poetry, religious texts like the Quran, and general literature.
-    Mehmed the Conqueror: High class people such as I are taught to read and write most frequently. We also use it for record-keeping and lawmaking.
+    Mehmed the Conqueror: Language is of utmost importance to us Ottomans.
+    Mehmed the Conqueror: Our main language is Ottoman Turkish. We use writing for architectural inscriptions, poetry, religious texts such as the Quran, and general literature.
+    Mehmed the Conqueror: People of the high class, such as myself, are most likely to be taught to read and write. We also use writing for record-keeping and lawmaking.
     => start
 
-- What issues is there with the Ottoman Empire?
-    Mehmed the Conqueror: What?! Preposterous! There is no issues wirth this kingdom! Everything is good just the way it is and just the way I've built it!
+- What issues does the Ottoman Empire have?
+    Mehmed the Conqueror: What?! Preposterous! There are no issues with this empire! Everything is good just the way it is and just the way I've built it!
     => start
 
 - Goodbye
-    Mehmed the Conqueror: Be good in the empire.
+    Mehmed the Conqueror: Behave well in the empire.
     => END
