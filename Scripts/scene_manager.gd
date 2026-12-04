@@ -24,16 +24,17 @@ func change_scene(path: String) -> void:
 	if _is_changing_scene:
 		push_warning("SceneManager: Ignoring scene change while a transition is in progress")
 		return
-	if not FileAccess.file_exists(path):
-		push_warning("Scene Manager: Attempted to change scene to non-real path: "+path)
+	var resource_path := _resolve_resource_path(path)
+	if not ResourceLoader.exists(resource_path):
+		push_warning("Scene Manager: Attempted to change scene to non-real path: " + resource_path)
 		return
 
 	_is_changing_scene = true
 	await _fade_to_black()
 
-	var error := get_tree().change_scene_to_file(path)
+	var error := get_tree().change_scene_to_file(resource_path)
 	if error != OK:
-		push_error("SceneManager: Failed to change scene to %s: %s" % [path, error_string(error)])
+		push_error("SceneManager: Failed to change scene to %s: %s" % [resource_path, error_string(error)])
 		await _fade_from_black()
 		_finish_transition()
 		return
@@ -44,15 +45,21 @@ func change_scene(path: String) -> void:
 
 
 func start_dialogue(dialogue_path: String, dialogue_cue: String = "start") -> void:
-
-	if not FileAccess.file_exists(dialogue_path):
-		push_error("SceneManager: Attempted to set dialogue to nonexistent path: "+dialogue_path)
+	var resource_path := _resolve_resource_path(dialogue_path)
+	if not ResourceLoader.exists(resource_path):
+		push_error("SceneManager: Attempted to set dialogue to nonexistent path: " + resource_path)
 		return
 
 	if _is_changing_scene:
 		await transition_finished
 
-	DialogueManager.show_dialogue_balloon(load(dialogue_path), dialogue_cue)
+	DialogueManager.show_dialogue_balloon(load(resource_path), dialogue_cue)
+
+
+func _resolve_resource_path(path: String) -> String:
+	if path.begins_with("res://") or path.begins_with("uid://"):
+		return path
+	return "res://" + path.trim_prefix("/")
 
 
 func _finish_transition() -> void:
